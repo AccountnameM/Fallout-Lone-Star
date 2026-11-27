@@ -1133,7 +1133,7 @@ On a Crit Fail, the chem doesn't work, having lost it's potency, and the Patient
 
 Each time a Chem is used, make a VIG check with a cumulative -2 for each dose you've taken in the
 last 24 hours or gain the [[Habit (Minor & Major)|Habit]] (Chem Addiction) hindrance. the DM chooses the specific Chem. If you would acquire multiple Habit hindrances, instead a Chem is added to the materials required each day. 
-if you Raise during administration, negate 2 points of penalties for Addiction. On fail, addiction checks are maid at a further -2
+if you Raise during administration, negate 2 points of penalties for Addiction. On fail, addiction checks are made at a further -2
 - Jet; AGL and related skills +1/+2, $20, .1lbs, 5rds,
 - Mentats; SMT and related skills +1/+2, $20, .1lbs, 5rds,
 - CalmX; SPT +1/+2, immediate save from Shaken on dose, $50, .1lbs, 1 minute,
@@ -1143,10 +1143,11 @@ if you Raise during administration, negate 2 points of penalties for Addiction. 
 - Psycho; +2/+4 Damage for melee, +1/+2 Toughness, ignore 1/2 points fatigue/wound penalties, 5rds, $50, .1lbs, 
 - Day Tripper; +2/+4 to Persuade, Perform, Taunt, and Intimidate. $40,  .1lbs, 1 hour,
 - Turbo; Ignore 1/2 points of Multi-Action and/or Sprint Penalties, 5rds. $20, .1lbs,
-- X-CELL; +1/+2 to all rolls for 5rds. Always top of initiative. Guarenteed addiction. $100, .1lbs, 
+- X-CELL; +1/+2 to all rolls for 5rds. Always top of initiative. Guaranteed addiction. $100, .1lbs, 
 **Non-Addictive Substances** 
 - Addictol; Remove all Addictions, $200, .1lbs,
 - Rad-Away; Removes 1/2 point of Fatigue from Radiation and clears Rad Pool in 1 minute, .3lbs, $20,
+- Rad-X; +4 to Vigor to resist Radiation for 24h and +2 for 48h, $25,
 - Stim-Pack; Removes 1/2 wounds in 1 minute, $20, .1lb,
 - Quik-Stim: Removes 1/2 wound immediately. $50,
 - Super Stim: Removes 1/2 wound immediately. +1/+2 to Soak rolls for 1 minute. After minute, Fatigue, $500,

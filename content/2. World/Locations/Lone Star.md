@@ -4,7 +4,7 @@ draft: true
 tags:
   - LOCATION
 ---
-Lone Star was founded 10 years ago by the prospector Todd Howard after prospecting found a few USSA Radioisotope Thermoelectric Generator generator within the ruins of Dallas. after a 
+Lone Star was founded 10 years ago by the prospector Todd Howard after prospecting found a few USSA Radioisotope Thermoelectric Generator  within the ruins of Dallas. after a 
 
 - An scavenging town looking through what was once Dallas
 - Built around a bunch of old suburban  houses

@@ -1,7 +1,7 @@
 ---
 draft: false
 ---
-Attributes: Agility d12, Smarts d4, Spirit d4, Strength d4, Vigor d8
+Attributes: Agility d12, Smarts d6, Spirit d4, Strength d4, Vigor d8
 
 
 Skills: Athletics d4, Common Knowledge d4, Driving d12, Notice d4, Persuasion d4, Piloting d12, Riding d6, Shooting d12+2, Stealth d4, Survival d4
@@ -21,4 +21,4 @@ Edges: [[Ambidextrous]], [[DeadShot]], [[Ace]]
 | [[Ace]]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Novice 1    |
 | Riding d6                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | Novice 2    |
 | Vigor d8                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | Novice 3    |
-|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |             |
+| Smarts d6                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | Seasoned 1  |
