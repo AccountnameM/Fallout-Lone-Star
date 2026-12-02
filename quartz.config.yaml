@@ -44,8 +44,9 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: "terminal"
+      theme: terminal
       mode: both
+      styleSettings: ./style-settings.json
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
