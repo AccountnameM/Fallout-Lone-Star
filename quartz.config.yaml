@@ -44,7 +44,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: Terminal
+      theme: terminal
       mode: both
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -277,6 +277,13 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: "@quartz-themes/core"
+    enabled: true
+    options:
+      theme: tokyo-night
+      mode: both
+      themeFonts: true
+    order: 10
   - source: "@quartz-themes/core"
     enabled: true
     options:
