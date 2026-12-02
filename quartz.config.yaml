@@ -45,8 +45,7 @@ plugins:
     enabled: true
     options:
       theme: terminal
-      mode: both
-      styleSettings: ./style-settings.json
+      mode: dark
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
@@ -281,15 +280,15 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: tokyo-night
-      mode: both
+      theme: terminal
+      mode: dark
       themeFonts: true
     order: 10
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: tokyo-night
-      mode: both
+      theme: terminal
+      mode: dark
       themeFonts: true
     order: 10
 layout:
