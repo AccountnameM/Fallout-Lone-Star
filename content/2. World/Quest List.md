@@ -11,8 +11,6 @@
 - ~~Help Higgs figure out what happened to him.~~
 - ~~You all learned from Grace that brain surgery was done on him. The only person who would know more is a person named Krieger who lives south of Ruins Dallas~~
 
-## ~~**Engine trouble**~~
-- ~~Oliver needs help to get engine part to fix a car he's been working on. He'll pay 400 caps for the endeavor, and he promised to help fix Old Mac Donald emotional display.~~
 
 
 

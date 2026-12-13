@@ -9,9 +9,9 @@ Pace: 6; Parry: 6; Toughness: 8(2)
 
 Gear: Scrap Armor, Metal (H, T, A, L) (+2), Blanket, Lighter, Bobby pin, First Aid Kit, Goggles, Canteen, Mess kit , Atlatl, Food, Water dirty, 2lb, Radio, Water; Clean
 
-Hindrances: [[Illiterate (Minor)]], [[Curious (Major)]]
+Hindrances: [[Illiterate (Minor)]], [[Curious (Major)]],
 
-Edges: [[Fallout Edges#Pyromania (combat)|Pyromania]]
+Edges: [[Fallout Edges#Pyromania (combat)|Pyromania]],[[Fallout Edges#Iron Bones (Background)|Iron Bones]],[[Trademark Weapon]],[[Attractive]]
 
 
 | Gain                                                                                                                                                                                                                                                                                                                            | Advancement |
@@ -20,4 +20,4 @@ Edges: [[Fallout Edges#Pyromania (combat)|Pyromania]]
 | Agility d8                                                                                                                                                                                                                                                                                                                      | Novice 1    |
 | [[Fallout Edges#Iron Bones (Background)\|Iron Bones]]                                                                                                                                                                                                                                                                           | Novice 2    |
 | [[Trademark Weapon]] Atlatl (Yeet Stick)                                                                                                                                                                                                                                                                                        | Novice 3    |
-|                                                                                                                                                                                                                                                                                                                                 |             |
+| [[Attractive]]                                                                                                                                                                                                                                                                                                                  | Seasoned 1  |
